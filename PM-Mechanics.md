@@ -13,6 +13,8 @@ The team's priority is to work on and complete those issues labelled as 'MVP' on
 
 When no 'MVP' issues remain and there is time remaining in the schedule the team can work on issues labelled as 'Reserve'.
 
+### MVP Issues
+
 When adding a new MVP issue to the project backlog modify it as follows:
 * Add the 'MVP' label.
 * Add the 'P2' label.
@@ -26,6 +28,8 @@ If you stop working on an MVP issue modify it as follows:
 * Remove the 'P1' label.
 * Add the 'P2' label.
 * Unassign yourself from the issue.
+
+### Reserve Issues
 
 When adding a new Reserve issue to the project backlog modify it as follows:
 * Add the 'Reserve' label.
@@ -43,6 +47,8 @@ If you stop working on a Reserve issue modify it as follows:
 
 ## Search Queries
 
+### MVP Issues
+
 * **All MVP Project Work (In Development, Available, Completed)**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AMVP
 
 * **MVP Project Work Currently In Development**: https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AMVP+label%3AP1
@@ -50,6 +56,8 @@ If you stop working on a Reserve issue modify it as follows:
 * **Available MVP Project Work**: https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AMVP+label%3AP2
 
 * **Completed MVP Project Work**: https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3AMVP+label%3AP1+
+
+### Reserve Issues
 
 * **All Reserve Project Work (In Development, Available, Completed)**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AReserve
 
