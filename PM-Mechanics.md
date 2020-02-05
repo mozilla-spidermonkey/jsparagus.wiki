@@ -4,7 +4,7 @@
 
 * **MVP**:  MVP Project Work the team is committing to complete within the forecast schedule.
 * **Reserve**:  Reserve Project Work the team is not committing to complete within the forecast schedule.
-* **P1**:  Project Work (MVP or Reserve) that is currently in development.
+* **P1**:  Project Work (MVP or Reserve) that is currently in development or completed.
 * **P2**:  Project Work (MVP or Reserve) that is available for selection.
 
 ## Issues
