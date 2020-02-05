@@ -36,4 +36,6 @@ When adding a new Reserve issue to the project backlog modify it as follows:
 
 * **Completed MVP Project Work**: https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3AMVP+label%3AP1+
 
+* **All Reserve Project Work (In Development, Available, Completed)**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AReserve
+
 * **Available Reserve Project Work**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AReserve+label%3AP2
