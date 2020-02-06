@@ -9,7 +9,9 @@
 
 ## Issues
 
-The team's priority is to work on and complete those issues labelled as 'MVP' only during the course of the project.
+### Priorities
+
+The team's priority is to first work on those issues labelled as 'MVP' during the course of the project.
 
 When no 'MVP' issues remain and there is time remaining in the schedule the team can work on issues labelled as 'Reserve'.
 
