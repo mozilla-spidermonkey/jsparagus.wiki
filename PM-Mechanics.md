@@ -1,5 +1,9 @@
 # PM Mechanics Used For Project
 
+## Project Tracking Dashboard
+
+* [View Dashboard](https://docs.google.com/spreadsheets/d/1NiR44s8qlvagystZawFXhU-_IxlcQMMaES5PDrs4Uu0/edit?usp=sharing)
+
 ## Labels
 
 * **MVP**:  MVP Project Work the team is committing to complete within the forecast schedule.
@@ -51,20 +55,20 @@ If you stop working on a Reserve issue modify it as follows:
 
 ### MVP Issues
 
-* **All MVP Project Work (In Development, Available, Completed)**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AMVP
+* [All MVP Project Work (In Development, Available, Completed)](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AMVP)
 
-* **MVP Project Work Currently In Development**: https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AMVP+label%3AP1
+* [MVP Project Work Currently In Development](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AMVP+label%3AP1)
 
-* **Available MVP Project Work**: https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AMVP+label%3AP2
+* [Available MVP Project Work](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AMVP+label%3AP2)
 
-* **Completed MVP Project Work**: https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3AMVP+label%3AP1+
+* [Completed MVP Project Work](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3AMVP+label%3AP1+)
 
 ### Reserve Issues
 
-* **All Reserve Project Work (In Development, Available, Completed)**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AReserve
+* [All Reserve Project Work (In Development, Available, Completed)](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AReserve)
 
-* **Reserve Project Work Currently In Development**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AReserve+label%3AP1+
+* [Reserve Project Work Currently In Development](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AReserve+label%3AP1+)
 
-* **Available Reserve Project Work**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AReserve+label%3AP2
+* [Available Reserve Project Work](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AReserve+label%3AP2)
 
-* **Completed Reserve Project Work**:  https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3AReserve+label%3AP1+
+* [Completed Reserve Project Work](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3AReserve+label%3AP1+)
