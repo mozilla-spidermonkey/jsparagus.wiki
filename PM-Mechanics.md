@@ -53,7 +53,9 @@ If you stop working on a Reserve issue modify it as follows:
 
 ## Contingency Use
 
-When a new MVP issue is added to the backlog one contingency will be removed in order that the project's scope does not expand.  You can view the current contingency count on the [Dashboard](https://docs.google.com/spreadsheets/d/1NiR44s8qlvagystZawFXhU-_IxlcQMMaES5PDrs4Uu0/edit?usp=sharing).
+When a new MVP issue is added to the MVP Backlog one contingency will be removed in order that the project's scope does not expand.  You can view the current contingency count on the [Dashboard](https://docs.google.com/spreadsheets/d/1NiR44s8qlvagystZawFXhU-_IxlcQMMaES5PDrs4Uu0/edit?usp=sharing).
+
+If no contingency remain then an existing MVP issue needs to be moved out to the Reserve Backlog in order to accommodate the addition of a brand new MVP issue. 
 
 ## Search Queries
 
