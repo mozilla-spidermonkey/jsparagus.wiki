@@ -1,3 +1,5 @@
+:warning: Not yet available. see https://bugzilla.mozilla.org/show_bug.cgi?id=1612515
+
 # Building SpiderMonkey with SmooshMonkey enabled
 
 ```
