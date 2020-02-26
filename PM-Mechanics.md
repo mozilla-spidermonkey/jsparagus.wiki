@@ -51,6 +51,10 @@ If you stop working on a Reserve issue modify it as follows:
 * Add the 'P2' label.
 * Unassign yourself from the issue.
 
+## Contingency Use
+
+When a new MVP issue is added to the backlog one contingency will be removed in order that the project's scope does not expand.  You can view the current contingency count on the [Dashboard](https://docs.google.com/spreadsheets/d/1NiR44s8qlvagystZawFXhU-_IxlcQMMaES5PDrs4Uu0/edit?usp=sharing).
+
 ## Search Queries
 
 ### MVP Issues
