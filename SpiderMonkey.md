@@ -38,7 +38,7 @@ cd $MOZROOT/js/src/jit-test
 * Run `./mach vendor rust`.
   This will create changes to the global `Cargo.lock` file,
   which should be committed separately (later).
-* Compile SpiderMonkey as usual, update to latest Jsparagus API changes, if any.
+* Compile SpiderMonkey with SmooshMonkey enabled, update to latest Jsparagus API changes, if any.
 * Once you're done, create two Gecko commits:
   * once for the `js/src/frontend/smoosh/Cargo.toml` changes
     as well as API changes.
@@ -68,4 +68,4 @@ unless you have the entry inside `exclude` in top-level `Cargo.toml`.
   and locate the `jsparagus = { git = "...", rev = "..." }`
 * Replace the line with `jsparagus = { path = "path to local clone" }`
 * Run `./mach vendor rust`.
-* Compile SpiderMonkey as usual
+* Compile SpiderMonkey SmooshMonkey enabled
