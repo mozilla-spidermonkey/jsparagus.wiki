@@ -15,7 +15,7 @@ Done by https://github.com/mozilla-spidermonkey/jsparagus/blob/master/.github/wo
 ```
 
 * On the next update, suppose that master head is `B`
-* Merge `X` and `B` as `MY`, discarding all changed from `X`
+* Merge `X` and `B` as `MY`, discarding all changed from `X` (so, all generated files are removed in `MY`)
 * commit generated files as `Y`, based on `MY`
 
 ```
