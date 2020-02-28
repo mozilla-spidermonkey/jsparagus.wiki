@@ -47,7 +47,7 @@ To see the `HEAD` of the branch without fetching:
 git ls-remote {remote_name} | grep refs/ci_generated/master
 ```
 
-where `{remote_name}` is origin or upstream or something.
+where `{remote_name}` is the name of remote for this repostiroy (`origin` or `upstream` or something)
 
 To fetch it to show log:
 ```
