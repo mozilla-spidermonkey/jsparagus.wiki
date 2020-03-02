@@ -1,5 +1,3 @@
-:warning: Not yet available. see https://bugzilla.mozilla.org/show_bug.cgi?id=1612515
-
 # Building SpiderMonkey with SmooshMonkey enabled
 
 ```
@@ -68,4 +66,4 @@ unless you have the entry inside `exclude` in top-level `Cargo.toml`.
   and locate the `jsparagus = { git = "...", rev = "..." }`
 * Replace the line with `jsparagus = { path = "path to local clone" }`
 * Run `./mach vendor rust`.
-* Compile SpiderMonkey SmooshMonkey enabled
+* Compile SpiderMonkey with SmooshMonkey enabled
