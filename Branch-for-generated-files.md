@@ -1,5 +1,3 @@
-(not yet available, see https://github.com/mozilla-spidermonkey/jsparagus/pull/364)
-
 Some crates have generated files, and they're not included in the `master` branch.
 We have `ci_generated` branch, that has those generated files.
 
