@@ -32,7 +32,7 @@ cd $MOZROOT/js/src/jit-test
 * Open the `js/src/frontend/smoosh/Cargo.toml` file in your local Gecko clone,
   and locate the `jsparagus = { git = "...", rev = "..." }`
 * Update the commit hash (`rev = ...`) to the desired Jsparagus git hash
-  in [`refs/ci_generated/master`](https://github.com/mozilla-spidermonkey/jsparagus/wiki/Branch-for-generated-files)
+  in [`ci_generated` branch](https://github.com/mozilla-spidermonkey/jsparagus/wiki/Branch-for-generated-files)
 * Run `./mach vendor rust`.
   This will create changes to the global `Cargo.lock` file,
   which should be committed separately (later).
@@ -54,7 +54,7 @@ hash commit in `js/src/frontend/smoosh/Cargo.toml` file, you need to:
 * and then, re-run `./mach vendor rust` as usual.
 
 :warning:
-The revision should contain generated files (see `refs/ci_generated/master`)
+The revision should contain generated files (see `ci_generated` branch)
 
 # Using a local Jsparagus fork in SpiderMonkey
 
