@@ -57,7 +57,7 @@ When a new MVP issue is added to the MVP Backlog one contingency will be removed
 
 If no contingency remain then an existing MVP issue needs to be moved out to the Reserve Backlog in order to accommodate the addition of a brand new MVP issue. 
 
-## Search Queries
+## GitHub Search Queries
 
 ### MVP Issues
 
@@ -78,3 +78,25 @@ If no contingency remain then an existing MVP issue needs to be moved out to the
 * [Available Reserve Project Work](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3AReserve+label%3AP2)
 
 * [Completed Reserve Project Work](https://github.com/mozilla-spidermonkey/jsparagus/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3AReserve+label%3AP1+)
+
+## Bugzilla Search Queries
+
+### MVP Issues
+
+* [All MVP Project Work (In Development, Available, Completed)](https://mzl.la/2Q6TXL0)
+
+* [MVP Project Work Currently In Development](https://mzl.la/336IJeO)
+
+* [Available MVP Project Work](https://mzl.la/38FzV0v)
+
+* [Completed MVP Project Work](https://mzl.la/2IISNkx)
+
+### Reserve Issues
+
+* [All Reserve Project Work (In Development, Available, Completed)](https://mzl.la/38HmGN1)
+
+* [Reserve Project Work Currently In Development](https://mzl.la/3cN8yVz)
+
+* [Available Reserve Project Work](https://mzl.la/39IWyT0)
+
+* [Completed Reserve Project Work](https://mzl.la/38ISX62)
