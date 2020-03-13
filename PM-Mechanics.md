@@ -4,14 +4,14 @@
 
 * [View Dashboard](https://docs.google.com/spreadsheets/d/1NiR44s8qlvagystZawFXhU-_IxlcQMMaES5PDrs4Uu0/edit?usp=sharing)
 
-## Labels
+## GitHub Labels
 
 * **MVP**:  MVP Project Work the team is committing to complete within the forecast schedule.
 * **Reserve**:  Reserve Project Work the team is not committing to complete within the forecast schedule.
 * **P1**:  Project Work (MVP or Reserve) that is currently in development or completed.
 * **P2**:  Project Work (MVP or Reserve) that is available for selection.
 
-## Issues
+## GitHub Issues
 
 ### Priorities
 
@@ -100,3 +100,33 @@ If no contingency remain then an existing MVP issue needs to be moved out to the
 * [Available Reserve Project Work](https://mzl.la/39IWyT0)
 
 * [Completed Reserve Project Work](https://mzl.la/38ISX62)
+
+## Bugzilla Tagging
+
+### MVP Bugs In Development
+
+* Set 'Status' field to 'Assigned'.
+* Set 'Priority' field to 'P1'.
+* Assign yourself to the 'Assignee' field.
+* Add '[smooshmonkey-mvp]' to the 'Whiteboard' field.
+
+### MVP Bugs In Backlog
+
+* Set 'Status' field to 'New'.
+* Set 'Priority' field to 'P2'.
+* Leave 'Assignee' field empty.
+* Add '[smooshmonkey-mvp]' to the 'Whiteboard' field.
+
+### Reserve Bugs In Development
+
+* Set 'Status' field to 'Assigned'.
+* Set 'Priority' field to 'P1'.
+* Assign yourself to the 'Assignee' field.
+* Add '[smooshmonkey-reserve]' to the 'Whiteboard' field.
+
+### Reserve Bugs In Backlog
+
+* Set 'Status' field to 'New'.
+* Set 'Priority' field to 'P2'.
+* Leave 'Assignee' field empty.
+* Add '[smooshmonkey-reserve]' to the 'Whiteboard' field.
