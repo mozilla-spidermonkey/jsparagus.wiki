@@ -15,7 +15,7 @@ We have a few different types of logging to help us understand what is going on 
   ])
 2
 ```
-* `--bytecode`: prints out the bytecode. example output:
+* `-D`, `--bytecode`: prints out the bytecode. example output:
 ```
 > 1 + 1
 
