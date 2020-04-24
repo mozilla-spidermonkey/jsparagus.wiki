@@ -81,6 +81,16 @@ Each of them are accumulated while visiting nodes inside the context, and propag
 Assuming all early errors are handled by `*EarlyErrorsContext` in early_errors.rs before performing scope analysis,
 scope analysis doesn't check any error.
 
+## SpiderMonkey's scope vs Spec's environment
+
+Scope data is constructed based on SpiderMonkey's scope data, that is slightly different than Spec's environment:
+
+ * In spec, bindings are stored in [Environment Record](https://tc39.es/ecma262/#sec-environment-records
+), that is a simple list of bindings, and they're referred by execution context's [LexicalEnvironment and VariableEnvironment components](https://tc39.es/ecma262/#table-23), so, single environment record has single kind of bindings
+ * In SpiderMonkey, bindings are stored in [Scope](https://searchfox.org/mozilla-central/rev/41c3ea3ee8eab9ce7b82932257cb80b703cbba67/js/src/vm/Scope.h#244), that is the list of bindings, and each binding has its kind, so single scope has multiple kinds of bindings
+
+So, creating a new environment in term of spec doesn't necessarily create a new Scope in term of SpiderMonkey.
+
 # Consumer
 
 ## Determine what opcode to use when accessing bindings
