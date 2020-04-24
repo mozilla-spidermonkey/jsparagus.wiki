@@ -100,7 +100,7 @@ https://github.com/mozilla-spidermonkey/jsparagus/blob/master/crates/emitter/src
 
 https://github.com/mozilla-spidermonkey/jsparagus/blob/master/crates/emitter/src/gcthings.rs
 
-Scope is allocated as GC thing in SpiderMonkey.
-data collected while scope analysis passed there, via `EmitResult`
+Scope is allocated as GC thing in SpiderMonkey,
+and data collected while scope analysis is passed there, via `EmitResult`
 
 
