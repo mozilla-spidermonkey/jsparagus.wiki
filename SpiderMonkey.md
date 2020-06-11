@@ -65,5 +65,4 @@ unless you have the entry inside `exclude` in top-level `Cargo.toml`.
 * Open the `js/src/frontend/smoosh/Cargo.toml` file in your local Gecko clone,
   and locate the `jsparagus = { git = "...", rev = "..." }`
 * Replace the line with `jsparagus = { path = "path to local clone" }`
-* Run `./mach vendor rust`.
 * Compile SpiderMonkey with SmooshMonkey enabled
