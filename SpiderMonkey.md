@@ -63,6 +63,6 @@ Do not put your external Jsparagus tree anywhere inside your Gecko tree,
 unless you have the entry inside `exclude` in top-level `Cargo.toml`.
 
 * Open the `js/src/frontend/smoosh/Cargo.toml` file in your local Gecko clone,
-  and locate the `jsparagus = { git = "...", rev = "..." }`
-* Replace the line with `jsparagus = { path = "path to local clone" }`
+  and locate 2 lines with `jsparagus = { git = "...", rev = "..." }`
+* Replace those 2 lines with `jsparagus = { path = "path to local clone" }`
 * Compile SpiderMonkey with SmooshMonkey enabled
