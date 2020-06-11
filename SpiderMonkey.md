@@ -30,7 +30,7 @@ cd $MOZROOT/js/src/jit-test
 # Bumping the version of Jsparagus in SpiderMonkey
 
 * Open the `js/src/frontend/smoosh/Cargo.toml` file in your local Gecko clone,
-  and locate the `jsparagus = { git = "...", rev = "..." }`
+  and locate 2 lines with `jsparagus = { git = "...", rev = "..." }`
 * Update the commit hash (`rev = ...`) to the desired Jsparagus git hash
   in [`ci_generated` branch](https://github.com/mozilla-spidermonkey/jsparagus/wiki/Branch-for-generated-files)
 * Run `./mach vendor rust`.
