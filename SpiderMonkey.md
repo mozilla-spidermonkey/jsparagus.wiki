@@ -62,6 +62,7 @@ The revision should contain generated files (see `ci_generated` branch)
 Do not put your external Jsparagus tree anywhere inside your Gecko tree,
 unless you have the entry inside `exclude` in top-level `Cargo.toml`.
 
+* Run `make check` in your local jsparagus directory
 * Open the `js/src/frontend/smoosh/Cargo.toml` file in your local Gecko clone,
   and locate 2 lines with `jsparagus = { git = "...", rev = "..." }`
 * Replace those 2 lines with `jsparagus = { path = "path to local clone" }`
