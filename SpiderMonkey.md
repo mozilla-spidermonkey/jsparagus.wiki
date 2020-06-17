@@ -17,6 +17,7 @@ cargo run --bin smoosh_tools build
 `cargo run --bin smoosh_tools build` does the following internally:
   * Modify `$MOZROOT/js/src/frontend/smoosh/Cargo.toml` to point local jsparagus clone
   * Run `./mach build` using `$JSPARAGUS/mozconfigs/smoosh-debug`
+    * the important config here is `--enable-smoosh`
 
 # Running SpiderMonkey JS shell
 
