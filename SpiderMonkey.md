@@ -11,10 +11,10 @@
 ```
 cd $JSPARAGUS
 make all
-cargo run build
+cargo run --bin smoosh_tools build
 ```
 
-`cargo run build` does the following internally:
+`cargo run --bin smoosh_tools build` does the following internally:
   * Modify `$MOZROOT/js/src/frontend/smoosh/Cargo.toml` to point local jsparagus clone
   * Run `./mach build` using `$JSPARAGUS/mozconfigs/smoosh-debug`
 
@@ -22,7 +22,7 @@ cargo run build
 
 ```
 cd $JSPARAGUS
-cargo run shell
+cargo run --bin smoosh_tools shell
 ```
 
 or, directly run the binary by:
@@ -35,10 +35,10 @@ $MOZROOT/obj-smoosh-debug/dist/bin/js --smoosh
 
 ```
 cd $JSPARAGUS
-cargo run test
+cargo run --bin smoosh_tools test
 ```
 
-`cargo run test` does the following internally:
+`cargo run --bin smoosh_tools test` does the following internally:
   * Run `./mach jstest` using `$JSPARAGUS/mozconfigs/smoosh-debug`
   * Run `./mach jit-test` using `$JSPARAGUS/mozconfigs/smoosh-debug`
 
@@ -46,11 +46,11 @@ cargo run test
 
 ```
 cd $JSPARAGUS
-cargo run bump
+cargo run --bin smoosh_tools bump
 ```
 
 And then add the updated files and commit it.
 
-`cargo run bump` does the following internally:
+`cargo run --bin smoosh_tools bump` does the following internally:
   * Modify `$MOZROOT/js/src/frontend/smoosh/Cargo.toml` to latest [`ci_generated` branch](https://github.com/mozilla-spidermonkey/jsparagus/wiki/Branch-for-generated-files) HEAD
   * Run `./mach vendor rust` to re-vendor jsparagus
