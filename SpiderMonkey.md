@@ -53,5 +53,5 @@ cargo run --bin smoosh_tools bump
 And then add the updated files and commit it.
 
 `cargo run --bin smoosh_tools bump` does the following internally:
-  * Modify `$MOZROOT/js/src/frontend/smoosh/Cargo.toml` to latest [`ci_generated` branch](https://github.com/mozilla-spidermonkey/jsparagus/wiki/Branch-for-generated-files) HEAD
+  * Modify `$MOZROOT/js/src/frontend/smoosh/Cargo.toml` to point the latest [`ci_generated` branch](https://github.com/mozilla-spidermonkey/jsparagus/wiki/Branch-for-generated-files) HEAD
   * Run `./mach vendor rust` to re-vendor jsparagus
